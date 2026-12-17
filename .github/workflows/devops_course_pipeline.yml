@@ -1,0 +1,16 @@
+name: DevOps Course Pipeline
+
+on:
+  push:
+    branches: [ main, dev ]
+
+jobs:
+  check-runner:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check runner info
+        run: |
+          echo "Hello from GitHub Actions runner!"
+          uptime
+          pwd
+          whoami
