@@ -6,7 +6,7 @@ metadata:
   labels:
     app: devops-psu
     svc: frontend
-    release-date: RELEASE-DATE
+    release-date: s1797571919
 spec:
   replicas: 1
   selector:
@@ -18,7 +18,7 @@ spec:
       labels:
         app: devops-psu
         svc: frontend
-        release-date: RELEASE-DATE
+        release-date: s1797571919
     spec:
       containers:
       - name: devops-psu-container
